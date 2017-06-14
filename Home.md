@@ -1,0 +1,1 @@
+Welcome to the poli2 wiki!
