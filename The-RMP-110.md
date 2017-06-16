@@ -12,6 +12,7 @@ The RMP driver is setup such that all configuration is stored in the environment
 
 ## Configuring ethernet
 _note: this is pre-router and thus pre-bridged connection(s) configuration_
+
 Add this to `/etc/network/interfaces`
 ```
 auto eth1
