@@ -25,3 +25,4 @@ netmask 255.255.255.0
 
 # References:
 [RMP wiki](https://github.com/StanleyInnovation/segway_v3_robot) (its cringily written, limit your exposure)
+[RMP manual](https://stanleyinnovation.com/wp-content/uploads/2014/09/RMP-440-LE-V3-Manual.pdf)
