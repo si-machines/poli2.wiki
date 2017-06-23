@@ -3,7 +3,7 @@ Currently, the RMP driver does not accept velocity or higher level navigation go
 
 Running this will bringup both the RMP driver and RMP navigation, establishing 2way communication.
 
-`roslaunch poli_bringup poli_navigation.launch`
+`roslaunch poli_launch poli_navigation.launch`
 
 ***
 
@@ -24,5 +24,6 @@ netmask 255.255.255.0
 ***
 
 # References:
-[RMP wiki](https://github.com/StanleyInnovation/segway_v3_robot) (its cringily written, limit your exposure)
+[RMP wiki](https://github.com/StanleyInnovation/segway_v3_robot)
+
 [RMP manual](https://stanleyinnovation.com/wp-content/uploads/2014/09/RMP-440-LE-V3-Manual.pdf)
