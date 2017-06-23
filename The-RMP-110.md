@@ -1,10 +1,24 @@
 # Launching the RMP
 Currently, the RMP driver does not accept velocity or higher level navigation goals without the RMP version of movebase running. Thus some form of navigation must always be on in order to communicate with the base bidirectionally.
 
-Running this will bringup both the RMP driver and RMP navigation, establishing 2way communication.
+First bring up the driver:
+
+`roslaunch poli_launch rmp_base.launch`
+
+Then bring up the interface that will allow commands to be processed:
 
 `roslaunch poli_launch poli_navigation.launch`
 
+
+## Teleoperation
+
+Ensure the playstation controller driver is running:
+
+`sixadd --start`
+
+then, in a separate terminal, 
+
+`roslaunch poli_navigation_launch playstation_teleop.launch`
 ***
 
 # Configuring your computer for RMP
