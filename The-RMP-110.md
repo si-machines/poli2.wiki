@@ -1,13 +1,11 @@
 # Launching the RMP
 Currently, the RMP driver does not accept velocity or higher level navigation goals without the RMP version of movebase running. Thus some form of navigation must always be on in order to communicate with the base bidirectionally.
 
-First bring up the driver:
+Bring up drive and command layer with:
 
-`roslaunch poli_launch rmp_base.launch`
+`roslaunch poli_launch base_bringup_exp.launch`
 
-Then bring up the interface that will allow commands to be processed:
-
-`roslaunch poli_launch poli_navigation.launch`
+`roslaunch poli_launch base_bringup_exp_aux.launch.launch`
 
 
 ## Teleoperation
