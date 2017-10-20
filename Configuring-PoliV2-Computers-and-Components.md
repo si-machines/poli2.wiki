@@ -4,16 +4,19 @@ Some initial setup is required to have the two Poli2 computers (`poli1` and `pol
 ## Setting up the connections in Ubuntu
 Each computer has an ethernet connection to the on-board router which must be specified manually to prevent conflicts with any wireless connections set up. 
 
+     auto lo
+     iface lo inet loopback
+     auto eno1
+     iface eno1 inet static
+     address 10.66.171.24
+     netmask 255.255.255.0
+
 Follow the following steps on **both** `poli1` and `poli2` computers:
 
-1. Open Network Manager and select `Edit Connections`
-2. Click `Add` 
-3. Select `Ethernet` for the type, and click `Create`
-4. Name the connection `Router`
-5. Click the `IPv4 Settings` tab
-6. In the lower right corner, click `Routes`
-7. Ensure both the following check boxes are checked and click `Save`
-8. Repeat steps 5-7 in the `IPv6 Settings` tab
+1. Edit `/etc/network/interfaces` file with sudo
+2. Fill in the file with the above codeblock
+3. Changes the IP address after `address` to match the IP of the computer whose file you're editing. Note that this gets set by DHCP handling of the router. See `Setting Up Network Connections for Router` for more information. In this case, 10.66.171.24 corresponds to `poli2` on the Poli-2.4G-1 network.
+4. Restart computer.
 
 ## Setting up network connections for the router
 [TODO]
