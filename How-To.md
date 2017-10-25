@@ -1,11 +1,10 @@
 ## System bringup
 ### Main components
 These files bring up the system critical components including device drivers and exposes them to ROS. Note that some components are connected to specific computers via USB. Consequently, the launchfile that brings up that driver must be run on the PC that the device is connected to. This is noted after the launch file.
-1. `roslaunch poli_launch base_bringup.launch` - **any pc** - Brings up base drivers and ROS system config
-2. `roslaunch poli_launch map_navigation.launch` - **any pc** -Brings up navigation stack using existing map for localization
-3. `roslaunch poli_launch kinova_arm.launch` - **poli2** - Brings up the custom Jaco2 arm driver and the Weiss gripper driver
-4. `roslaunch poli2_full_moveit moveit.launch` - **any pc** - Brings up MoveIt! configuration that is aware of the whole
-robot
+1. `roslaunch poli_launch poli1_bringup.launch` - **poli1** - Brings up pillar and vacuum drivers
+2. `roslaunch poli_launch poli2_bringup.launch` - **poli2** -Brings up base, arm, navigation stack using existing map for localization
+3. `roslaunch poli_launch scan_merger.launch` - **poli2** - Brings up node to merge front/rear laser scans. Must be launched AFTER `poli2_bringup.launch`
+
 ### Auxillery components
 1. `roslaunch poli_navigation_apps playstation_teleop.launch` - **poli1** - Starts base teleop through a paired playstation controller. Requires that `base_bringup.launch` be up.
 ## Navigation
@@ -16,3 +15,18 @@ robot
 4. If the map looks good save it: `rosrun map_server map_saver -f my_new_map` - This saves two files: my_new_map.yaml and my_new_map.pgm
 
 If you ever move the **.pgm** and **.yaml** files to a different folder, you must edit the contents of the **.yaml** file with the new location of the **.pgm** file.
+
+## Commanding Elements
+Most elements can be commanded through `rostopic echo`. Here we list the topics used to command the different components.
+### Pillar
+`/pillar/command`.
+
+Units are in meters
+### Gripper fingers
+`/wsg_50_driver/wsg/goal_position`
+
+Note for this topic, the mode can be left blank, but velocity must be non-zero. Units are in mm. Max range is ~65 mm. Min range is 0mm.
+### Pan motor
+`/pan_motor/position_controller/command`
+### Tilt motor
+`/tilt_motor/position_controller/command`
