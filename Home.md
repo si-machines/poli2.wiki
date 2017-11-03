@@ -1,10 +1,7 @@
 ## Poli2
 For a quick-start reference, checkout the [How-To](https://github.com/si-machines/poli2/wiki/How-To) page. This page contains the most up-to-date information on how to run Poli2 systems.
 
-## Current state
-The current state of this wiki is highly segmented. Specific pages exist on how to run specific components. These pages will disappear when they become integrated into the normal bringup procedures.
-
-#Integration status:
+# Integration status:
 * Base            -  **Done**
 * Pillar          -  **Done**
 * Pan-Tilt        -  **Done**
