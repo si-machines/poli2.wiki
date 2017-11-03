@@ -8,11 +8,11 @@ The current state of this wiki is highly segmented. Specific pages exist on how 
 * Base            -  **Done**
 * Pillar          -  **Done**
 * Pan-Tilt        -  **Done**
-* Arm             -  All but gravity compensation
+* Arm             -  **Done**
 * Gripper         -  **Done**
 * MoveIt!         -  Arm integrated, pillar and gripper separate
 * Navigation      -  **Done**
 * 3D Vision       -  **Done**
 * Vacuum gripper  -  Code exists, system has not be autonomously run
 * LED driver      -  Not yet implemented
-* Sonar           -  Not yet implemented
+* Sonar           -  **Done**
