@@ -7,6 +7,12 @@ These files bring up the system critical components including device drivers and
 
 ### Auxillery components
 1. `roslaunch poli_navigation_apps playstation_teleop.launch` - **poli1** - Starts base teleop through a paired playstation controller. Requires that `base_bringup.launch` be up.
+
+### Automating Bringup Procedure
+There is a supported method to install launch files as startup services through ROS using the `robot_upstart` package. Much of the work to do the installation has been prepared in the form of scripts.
+
+See `poli_launch/scripts/install_<PC>`. These scripts install the bringup launch files. Note that doing this can cause confusion when multiple user accounts are being used, and that any changes to launch files will require rerunning the installation scripts.
+
 ## Navigation
 ### Making a map
 1. Bringup `base_bringup.launch` and `playstation_teleop.launch`.
