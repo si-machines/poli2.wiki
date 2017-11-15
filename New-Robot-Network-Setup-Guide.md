@@ -1,3 +1,6 @@
+This page details how to configure a new robot. For existing robots, these steps have already been carried out and do not need to be done again.
+
+
 The Segway RMP base is set in the 10.66.171.x sub net. This requires us to change all other networked devices (router, lasers, computers) to accept being addressed in this range. For simplicity, we try to keep all IP addresses consistent across all robots. Reference the table below when setting the IPs of the various components.
 
     Wireless router - 10.66.171.1 
