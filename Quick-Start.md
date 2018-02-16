@@ -10,17 +10,11 @@ Assuming `catkin_ws` is initialized and using a PoliV2 computer.
 4.  `rosdep install --from-paths src --ignore-src --rosdistro=kinetic -y`
 5.  `cd ~/catkin_ws/src` 
 6.  `wstool init ./ ./poli2/dependencies.rosinstall`
-     - use the forked version of the dynamixel repo (with the correct branch)
-     - same with the messages
-     - dynamixel repo needs to be fixed to reference the forked one in si-machines 
 7.  `sudo apt-get purge ros-kinetic-dynamixel-workbench-toolbox`
-     Missing:
-     - qt_build
-     - ecl_geometry
-     - base_local_planner (navigation)
      
      To-do: figure out what packages to use and not use from open-source perspective
-
+8. `roscd kinova_arm_moveit_demo`
+9. `touch CATKIN_IGNORE`
 
 In the future you can update from all repos using the `wstool update` command.
 
