@@ -33,9 +33,11 @@ Finally, you need to generate `ros_lib`. Before running this, you **NEED** to ha
 
 Still in the `~/sketchbook/libraries` folder, run
 
-    rosrun rosserial_arduino make_libraries .
+    rosrun rosserial_arduino make_libraries.py .
 
 which generates base ROS messages and libraries, but also any custom messages that exist on your system.
+
+Check the [ros wiki page](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup) for setting up the IDE if you encounter issues.
 
 ## Editing and flashing files
 You can now edit the files that exist in the `poli_launch/scripts/arduino` directory of the repository through the Arduino IDE. You should be able to compile and flash to `Poli2` arduinos. Flashing is done through the IDE and must happen when the arduino is NOT being run on ROS- ie the robot should not be brought up through launch files.
