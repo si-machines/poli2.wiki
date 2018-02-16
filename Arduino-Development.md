@@ -38,7 +38,7 @@ Still in the `~/sketchbook/libraries` folder, run
 which generates base ROS messages and libraries, but also any custom messages that exist on your system.
 
 ## Editing and flashing files
-You can now edit the files that exist in the `poli_launch/scripts/arduino` directory of the repository through the Arduino IDE. You should be able to compile and flash to `Poli2` arduinos.
+You can now edit the files that exist in the `poli_launch/scripts/arduino` directory of the repository through the Arduino IDE. You should be able to compile and flash to `Poli2` arduinos. Flashing is done through the IDE and must happen when the arduino is NOT being run on ROS- ie the robot should not be brought up through launch files.
 
 **NOTE**: it IS important to flash the file to the correct file to the correct arduino (identified by its device name on the computer) and selecting the correct board.
 
