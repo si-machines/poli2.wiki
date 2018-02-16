@@ -47,14 +47,16 @@ If you ever move the **.pgm** and **.yaml** files to a different folder, you mus
 ## Commanding Elements
 Most elements can be commanded through `rostopic echo`. Here we list the topics used to command the different components.
 ### Pillar
-`/pillar/command`.
+Units are in meters. Range: 0 to 0.4
 
-Units are in meters
-### Gripper fingers
-`/wsg_50_driver/wsg/goal_position`
+Topic: `/pillar/command`
 
-Note for this topic, the mode can be left blank, but velocity must be non-zero. Units are in mm. Max range is ~65 mm. Min range is 0mm.
 ### Pan motor
-`/pan_motor/position_controller/command`
+Units are in radians, approximate range is -1.7 to 1.7.
+
+Topic: `/pan_motor/position_controller/command` 
+
 ### Tilt motor
-`/tilt_motor/position_controller/command`
+Units are in radians, approximate range is 0 to 1.2.
+
+Topic: `/tilt_motor/position_controller/command`
