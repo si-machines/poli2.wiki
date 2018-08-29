@@ -3,7 +3,7 @@ is located in the hlpr_documentation package's [GitHub wiki](https://github.com/
 
 ```bash
 sudo apt update
-sudo apt install -yqq python-catkin-tools
+sudo apt install -yq python-catkin-tools
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
 git clone https://github.com/si-machines/poli2.git
