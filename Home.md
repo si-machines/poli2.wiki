@@ -3,13 +3,13 @@ This is the Wiki for using the Poli2 robot platform. Currently, this family of r
 ## Setting up a new development machine
 You can do it in two terminal commands from your home directory!
 
-**Segway base (i.e. moe):**
+**For working with a Poli2 with a Segway base (i.e. moe):**
 ```bash
 wget https://raw.githubusercontent.com/si-machines/poli2/master/setup/poli2_segway/dev/setup.sh
 bash setup.sh
 ```
 
-**Fetch base (i.e. barton or lupe):**
+**For working witha Poli2 with a Fetch base (i.e. barton or lupe):**
 ```bash
 # coming soon!
 ```
