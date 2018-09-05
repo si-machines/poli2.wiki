@@ -1,5 +1,5 @@
 **This is not the procedure for setting up a development machine. That procedure
-is located in the hlpr_documentation package's [GitHub wiki](https://github.com/HLP-R/hlpr_documentation/wiki).**
+is located on the [homepage](https://github.com/si-machines/poli2/wiki).**
 
 ## Step 1 (all machine types): 
 ```bash
