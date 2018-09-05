@@ -1,25 +1,33 @@
 **This is not the procedure for setting up a development machine. That procedure
 is located in the hlpr_documentation package's [GitHub wiki](https://github.com/HLP-R/hlpr_documentation/wiki).**
 
+## Step 1 (all machine types): 
 ```bash
 sudo apt update
 sudo apt install -yq python-catkin-tools
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
-git clone https://github.com/si-machines/poli2.git
+```
+
+## Step 2 (varies based on robot base and whether you're working on machine 1 or machine 2
+### Machine 1 on a Segway base (i.e. `moe1`):
+```bash
+wget https://raw.githubusercontent.com/si-machines/poli2/master/setup/poli2_segway/machine1/poli2_segway_machine1.rosinstall
+wstool init ./ poli2_segway_machine1.rosinstall
+```
+*other configurations coming soon*
+
+## Step 3 (all machine types):
+```bash
 rosdep update
 rosdep install --from-paths . --ignore-src --rosdistro=kinetic -y
-wstool init ./ ./poli2/dependencies.rosinstall
 sudo apt-get purge ros-kinetic-dynamixel-workbench-toolbox
 touch kinova-ros/kinova_moveit_demo/kinova_arm_moveit_demo/CATKIN_IGNORE
 catkin build
 ```
-To-do: figure out what packages to use and not use from open-source perspective
 
 ## Updating
-In the future you can update from all repos using the `wstool update` command.
-
-This pulls all dependencies from the packages `package.xml` files and then uses `wstool` to pull specific forks and branches we depend on.
+In the future you can update from all repos using the `wstool update` command. This essentially runs `git pull` in all the packages listed in the rosinstall file. 
 
 
 ### Testing installation
