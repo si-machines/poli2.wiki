@@ -6,7 +6,7 @@ You can do it in two terminal commands from your home directory!
 **For working with a Poli2 with a Segway base (i.e. moe):**
 ```bash
 wget https://raw.githubusercontent.com/si-machines/poli2/master/setup/poli2_segway/dev/setup.sh
-bash setup.sh
+bash ./setup.sh
 ```
 
 **For working witha Poli2 with a Fetch base (i.e. barton or lupe):**
