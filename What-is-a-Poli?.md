@@ -5,8 +5,8 @@ si-machines: Andrea Thomaz's lab at University of Texas Austin
 PeARL: Scott Niekum's lab at University of Texas Austin
 HLP-R: The shared codebase between GT-RAIL, si-machines, and PeARL labs.
 
-| Robot Platform   | Base Type    | Robots with this Configuration   |
-|------------------|--------------|----------------------------------|
-| Vector           | Stanley Omni | Poli (or Poli1)                  |
-| Poli2            | Segway       | Moe                              |
-| Poli2 (v2?)      | Fetch Freight| Lupe, Barton                     |
+| Robot Platform   | Base Type     | Robots with this Configuration   |
+|------------------|---------------|----------------------------------|
+| Vector           | Stanley Omni  | Poli (or Poli1)                  |
+| Poli2 (Segway)   | Segway        | Moe                              |
+| Poli2 (Freight)  | Fetch Freight | Lupe, Barton                     |
