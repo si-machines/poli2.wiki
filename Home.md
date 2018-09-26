@@ -18,9 +18,6 @@ bash ./setup.sh
  - [Networking](https://github.com/si-machines/poli2/wiki/New-Robot-Network-Setup-Guide)
  - [Codebase](https://github.com/si-machines/poli2/wiki/Codebase-Setup)
 
-## Launch file overview
- - See [Quick-Start](https://github.com/si-machines/poli2/wiki/Quick-Start).
-
 ## (outdated, but still sometimes useful) user guide
-A comprehensive User Guide for the robot exists detailing components, getting started, user accounts, charging the robot, troubleshooting and wiring diagrams. It is **thoroughly recommended** that you read this guide, as it answers many initial questions. This guide is available [here](https://github.com/si-machines/poli2/blob/documentation/documentation/poliV2_manual/poliV2_manual.pdf).
+A comprehensive User Guide for the robot exists detailing components, getting started, user accounts, charging the robot, troubleshooting and wiring diagras.roughly recommended** that you read this guide, as it answers many initial questions. This guide is available [here](https://github.com/si-machines/poli2/blob/documentation/documentation/poliV2_manual/poliV2_manual.pdf).
 
