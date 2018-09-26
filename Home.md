@@ -19,5 +19,5 @@ bash ./setup.sh
  - [Codebase](https://github.com/si-machines/poli2/wiki/Codebase-Setup)
 
 ## (outdated, but still sometimes useful) user guide
-A comprehensive User Guide for the robot exists detailing components, getting started, user accounts, charging the robot, troubleshooting and wiring diagras.roughly recommended** that you read this guide, as it answers many initial questions. This guide is available [here](https://github.com/si-machines/poli2/blob/documentation/documentation/poliV2_manual/poliV2_manual.pdf).
+A comprehensive User Guide for the robot exists detailing components, getting started, user accounts, charging the robot, troubleshooting and wiring diagrams. This guide is available [here](https://github.com/si-machines/poli2/blob/documentation/documentation/poliV2_manual/poliV2_manual.pdf).
 
