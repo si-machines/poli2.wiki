@@ -1,4 +1,4 @@
-Most subsystems on Poli2 can be commanded through `rostopic echo`. Here we list the topics used to command the different components.
+Most subsystems on Poli2 can be commanded through `rostopic pub` and `rosservice call`. Here we list the topics used to command the different components.
 
 ## Pillar
 Units are in meters. Range: 0 to 0.4
