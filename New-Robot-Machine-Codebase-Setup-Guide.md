@@ -3,6 +3,8 @@ is located on the [homepage](https://github.com/si-machines/poli2/wiki).**
 
 ## Step 1 (all machine types): 
 ```bash
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
+wget http://packages.ros.org/ros.key -O - | sudo apt-key add -
 sudo apt update
 sudo apt install -yq python-catkin-tools
 mkdir -p ~/catkin_ws/src
