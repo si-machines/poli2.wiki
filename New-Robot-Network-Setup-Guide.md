@@ -22,10 +22,10 @@ The Segway RMP base is set in the 10.66.171.x sub net. This requires us to chang
 
 
 # Step 1: Setting Up Your Router
-This step could be done from any OS but here we assume you're on Linu
+This step could be done from any OS but here we assume you're on Linux.
 1. Connect a computer to the router via Ethernet cable.
 1. Connect your computer to the wired network. This may happen automatically. If not, use the network menu on your computer to connect to the wired connection, which may be named something like "Auto Ethernet."
-1. Find the router's current IP address (which we are going to change in a bit). One way to find it is by running the terminal command `nm-tool | grep -i gateway | xargs echo | cut -d' ' -f2`.
+1. Find the router's current IP address (which we are going to change in a bit). One way to find it is by running the terminal command `ip route show | grep -i 'default via'| awk '{print $3 }'`.
 1. Log in to the router by navigating to its IP address (which you just found in the prior step) in a web browser. The password for the router will either be one of the lab's default passwords, or the manufacturer's default. If none of the lab standard passwords work, Google "default password <my router model>" to find the default password. 
 1. Change the router's own IP address to the address listed in the IP Lookup Table above.
 1. Change the wireless network names. The standard names for the 2.5 GHz and 5 GHz networks are `x-2.4G` and `x-5G`. Example: `poli-2.4G`, `poli-5G`.
